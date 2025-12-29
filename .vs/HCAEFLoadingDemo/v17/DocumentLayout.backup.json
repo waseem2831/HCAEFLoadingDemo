@@ -1,0 +1,173 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\PatientAppointmentSystem\\HCAEFLoadingDemo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F14FCCCC-DBD8-4B59-A63D-E4E11F0AB51B}|HCAEFLoadingDemo.csproj|c:\\patientappointmentsystem\\hcaefloadingdemo\\pages\\loadingdemo.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F14FCCCC-DBD8-4B59-A63D-E4E11F0AB51B}|HCAEFLoadingDemo.csproj|solutionrelative:pages\\loadingdemo.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F14FCCCC-DBD8-4B59-A63D-E4E11F0AB51B}|HCAEFLoadingDemo.csproj|c:\\patientappointmentsystem\\hcaefloadingdemo\\pages\\loadingdemo.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F14FCCCC-DBD8-4B59-A63D-E4E11F0AB51B}|HCAEFLoadingDemo.csproj|solutionrelative:pages\\loadingdemo.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F14FCCCC-DBD8-4B59-A63D-E4E11F0AB51B}|HCAEFLoadingDemo.csproj|c:\\patientappointmentsystem\\hcaefloadingdemo\\pages\\index1.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F14FCCCC-DBD8-4B59-A63D-E4E11F0AB51B}|HCAEFLoadingDemo.csproj|solutionrelative:pages\\index1.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F14FCCCC-DBD8-4B59-A63D-E4E11F0AB51B}|HCAEFLoadingDemo.csproj|c:\\patientappointmentsystem\\hcaefloadingdemo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F14FCCCC-DBD8-4B59-A63D-E4E11F0AB51B}|HCAEFLoadingDemo.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F14FCCCC-DBD8-4B59-A63D-E4E11F0AB51B}|HCAEFLoadingDemo.csproj|c:\\patientappointmentsystem\\hcaefloadingdemo\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F14FCCCC-DBD8-4B59-A63D-E4E11F0AB51B}|HCAEFLoadingDemo.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F14FCCCC-DBD8-4B59-A63D-E4E11F0AB51B}|HCAEFLoadingDemo.csproj|c:\\patientappointmentsystem\\hcaefloadingdemo\\data\\hcadbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F14FCCCC-DBD8-4B59-A63D-E4E11F0AB51B}|HCAEFLoadingDemo.csproj|solutionrelative:data\\hcadbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F14FCCCC-DBD8-4B59-A63D-E4E11F0AB51B}|HCAEFLoadingDemo.csproj|c:\\patientappointmentsystem\\hcaefloadingdemo\\hcaefloadingdemo.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{F14FCCCC-DBD8-4B59-A63D-E4E11F0AB51B}|HCAEFLoadingDemo.csproj|solutionrelative:hcaefloadingdemo.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F14FCCCC-DBD8-4B59-A63D-E4E11F0AB51B}|HCAEFLoadingDemo.csproj|c:\\patientappointmentsystem\\hcaefloadingdemo\\models\\shift.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F14FCCCC-DBD8-4B59-A63D-E4E11F0AB51B}|HCAEFLoadingDemo.csproj|solutionrelative:models\\shift.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F14FCCCC-DBD8-4B59-A63D-E4E11F0AB51B}|HCAEFLoadingDemo.csproj|c:\\patientappointmentsystem\\hcaefloadingdemo\\models\\nurse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F14FCCCC-DBD8-4B59-A63D-E4E11F0AB51B}|HCAEFLoadingDemo.csproj|solutionrelative:models\\nurse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LoadingDemo.cshtml.cs",
+              "DocumentMoniker": "C:\\PatientAppointmentSystem\\HCAEFLoadingDemo\\Pages\\LoadingDemo.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\LoadingDemo.cshtml.cs",
+              "ToolTip": "C:\\PatientAppointmentSystem\\HCAEFLoadingDemo\\Pages\\LoadingDemo.cshtml.cs*",
+              "RelativeToolTip": "Pages\\LoadingDemo.cshtml.cs*",
+              "ViewState": "AgIAAFwAAAAAAAAAAAAAwGUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T06:34:35.225Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LoadingDemo.cshtml",
+              "DocumentMoniker": "C:\\PatientAppointmentSystem\\HCAEFLoadingDemo\\Pages\\LoadingDemo.cshtml",
+              "RelativeDocumentMoniker": "Pages\\LoadingDemo.cshtml",
+              "ToolTip": "C:\\PatientAppointmentSystem\\HCAEFLoadingDemo\\Pages\\LoadingDemo.cshtml*",
+              "RelativeToolTip": "Pages\\LoadingDemo.cshtml*",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAAAFYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-29T06:33:50.321Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index1.cshtml",
+              "DocumentMoniker": "C:\\PatientAppointmentSystem\\HCAEFLoadingDemo\\Pages\\Index1.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Index1.cshtml",
+              "ToolTip": "C:\\PatientAppointmentSystem\\HCAEFLoadingDemo\\Pages\\Index1.cshtml*",
+              "RelativeToolTip": "Pages\\Index1.cshtml*",
+              "ViewState": "AgIAAFUAAAAAAAAAAAAAAGcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-29T06:26:26.766Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\PatientAppointmentSystem\\HCAEFLoadingDemo\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\PatientAppointmentSystem\\HCAEFLoadingDemo\\Program.cs*",
+              "RelativeToolTip": "Program.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T06:22:59.252Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\PatientAppointmentSystem\\HCAEFLoadingDemo\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\PatientAppointmentSystem\\HCAEFLoadingDemo\\appsettings.json*",
+              "RelativeToolTip": "appsettings.json*",
+              "ViewState": "AgIAAA8AAAAAAAAAAADwvxgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-29T06:21:44.071Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "HCADbContext.cs",
+              "DocumentMoniker": "C:\\PatientAppointmentSystem\\HCAEFLoadingDemo\\Data\\HCADbContext.cs",
+              "RelativeDocumentMoniker": "Data\\HCADbContext.cs",
+              "ToolTip": "C:\\PatientAppointmentSystem\\HCAEFLoadingDemo\\Data\\HCADbContext.cs*",
+              "RelativeToolTip": "Data\\HCADbContext.cs*",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAwCoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T06:19:55.905Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "HCAEFLoadingDemo",
+              "DocumentMoniker": "C:\\PatientAppointmentSystem\\HCAEFLoadingDemo\\HCAEFLoadingDemo.csproj",
+              "RelativeDocumentMoniker": "HCAEFLoadingDemo.csproj",
+              "ToolTip": "C:\\PatientAppointmentSystem\\HCAEFLoadingDemo\\HCAEFLoadingDemo.csproj*",
+              "RelativeToolTip": "HCAEFLoadingDemo.csproj*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-29T06:19:12.463Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Shift.cs",
+              "DocumentMoniker": "C:\\PatientAppointmentSystem\\HCAEFLoadingDemo\\Models\\Shift.cs",
+              "RelativeDocumentMoniker": "Models\\Shift.cs",
+              "ToolTip": "C:\\PatientAppointmentSystem\\HCAEFLoadingDemo\\Models\\Shift.cs*",
+              "RelativeToolTip": "Models\\Shift.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T06:17:31.825Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Nurse.cs",
+              "DocumentMoniker": "C:\\PatientAppointmentSystem\\HCAEFLoadingDemo\\Models\\Nurse.cs",
+              "RelativeDocumentMoniker": "Models\\Nurse.cs",
+              "ToolTip": "C:\\PatientAppointmentSystem\\HCAEFLoadingDemo\\Models\\Nurse.cs*",
+              "RelativeToolTip": "Models\\Nurse.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T06:15:50.316Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
